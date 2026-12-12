@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>따꼼햐 개인정보처리방침 · MAKERNEL</title>
+<style>
+  :root { --ink: #1f2a5c; --sub: #4a5578; --line: #e3e6f0; --accent: #2bb3a3; --bg: #f7f8fc; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.75; font-size: 16px; word-break: keep-all;
+  }
+  header { background: #1b2350; color: #fff; padding: 40px 20px 32px; }
+  header .wrap { max-width: 760px; margin: 0 auto; }
+  header .brand { font-size: 13px; letter-spacing: 3px; color: #8fe3d6; font-weight: 700; }
+  header h1 { margin: 8px 0 4px; font-size: 26px; }
+  header p { margin: 0; color: #c9cee6; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+  .summary {
+    background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--accent);
+    border-radius: 14px; padding: 18px 20px; margin-bottom: 28px;
+  }
+  .summary strong { display: block; margin-bottom: 6px; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; padding-top: 6px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: none; }
+  p, li { color: var(--sub); }
+  ul { padding-left: 22px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; background: #fff; }
+  th, td { border: 1px solid var(--line); padding: 10px; text-align: left; vertical-align: top; }
+  th { background: #eef1f8; color: var(--ink); width: 30%; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; font-size: 13px; color: #8a91ad; }
+  a { color: #1e8f82; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">MAKERNEL</div>
+    <h1>따꼼햐 개인정보처리방침</h1>
+    <p>시행일: 2026년 12월 12일</p>
+  </div>
+</header>
+
+<main>
+  <div class="summary">
+    <strong>한눈에 보기</strong>
+    <ul>
+      <li>따꼼햐는 회원가입이 없고, 개발자(MAKERNEL)가 운영하는 서버도 없습니다.</li>
+      <li>식사·혈당·주사·메모 기록은 사용자의 폰 안에만 저장됩니다. 개발자는 이 기록을 받거나 볼 수 없습니다.</li>
+      <li>음식 사진은 분석할 때만 사용자가 직접 넣은 제미나이 키로 구글에 바로 보내집니다.</li>
+      <li>혈당은 사용자가 넣은 나이트스카웃 주소에서 앱이 직접 읽어 옵니다.</li>
+      <li>광고, 사용 통계 수집 도구, 위치 정보를 쓰지 않습니다.</li>
+    </ul>
+  </div>
+
+  <h2>1. 처리하는 정보와 목적</h2>
+  <table>
+    <tr><th>식사·주사·메모 기록, 앱 설정</th><td>사용자가 직접 입력하거나 저장한 내용입니다. 식후 혈당 기록, 리포트, 위젯 표시에 쓰이며 폰 안에만 저장됩니다.</td></tr>
+    <tr><th>음식 사진</th><td>사진 분석을 누를 때 음식 이름과 영양 정보를 추정하기 위해 Google Gemini API로 보내집니다. 그릇 크기재기를 쓴 경우 재 둔 그릇 크기도 함께 보내집니다. 찍은 사진 자체는 기록에 저장하지 않으며, 식사 카드에 쓰는 대표 음식 부분의 작은 그림만 폰 안에 저장됩니다.</td></tr>
+    <tr><th>혈당 정보</th><td>사용자가 설정에 넣은 나이트스카웃(Nightscout) 사이트에서 혈당 값을 읽어 와 화면, 알림, 위젯, AOD에 보여 줍니다. 혈당 값은 개발자에게 보내지지 않습니다.</td></tr>
+    <tr><th>나이트스카웃 주소·토큰, 제미나이 키</th><td>위 기능을 쓰기 위해 폰 안에 저장됩니다. 개발자에게 보내지지 않습니다.</td></tr>
+  </table>
+
+  <h2>2. 외부 서비스로 보내지는 정보</h2>
+  <ul>
+    <li><b>Google Gemini API</b>: 음식 사진과 분석 요청 글(음식 이름, 양 등)이 사용자 본인의 제미나이 키로 구글에 직접 보내집니다. 구글의 무료 사용 등급에서는 보낸 내용이 구글 제품 개선에 쓰일 수 있습니다(유료 등급은 쓰이지 않음). 자세한 내용은 <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API 이용약관</a>과 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">구글 개인정보처리방침</a>을 따릅니다.</li>
+    <li><b>나이트스카웃</b>: 사용자가 직접 운영하거나 가입한 나이트스카웃 사이트에서 혈당을 읽어 옵니다. 그 사이트의 정보 처리는 해당 서비스의 정책을 따릅니다.</li>
+    <li><b>makernel.com</b>: 앱을 켤 때 사진 분석에 쓸 모델 목록과 공지를 읽기 위해 makernel.com(GitHub Pages)에 접속합니다. 이때 사용자의 기록이나 개인 정보는 보내지 않습니다. 접속 기록(IP 주소 등)은 GitHub의 서버에 남을 수 있으며 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub 개인정보 보호정책</a>을 따릅니다.</li>
+  </ul>
+  <p>개발자는 위의 경우 외에 사용자의 정보를 다른 곳에 제공하거나 판매하지 않습니다.</p>
+
+  <h2>3. 백업</h2>
+  <ul>
+    <li><b>안드로이드 자동 백업</b>: 안드로이드 기능에 따라 앱 설정과 기록이 사용자 본인의 구글 드라이브에 자동 백업될 수 있으며, 앱을 다시 설치하면 되돌려질 수 있습니다. 폰 설정의 구글 백업 메뉴에서 끌 수 있습니다.</li>
+    <li><b>기록 백업 파일</b>: 설정의 기록 백업으로 만든 파일은 사용자가 고른 곳(드라이브, 메일, 메신저 등)에 사용자가 직접 저장하거나 보냅니다.</li>
+  </ul>
+
+  <h2>4. 앱이 요청하는 권한</h2>
+  <table>
+    <tr><th>카메라</th><td>음식 사진 촬영, 그릇 크기재기</td></tr>
+    <tr><th>알림</th><td>혈당과 식후 변화를 알림창에 보여 주기</td></tr>
+    <tr><th>알람 및 리마인더</th><td>화면이 꺼져 있을 때 혈당을 제때 다시 받아 오기</td></tr>
+    <tr><th>접근성</th><td>꺼진 화면(AOD) 위에 혈당 창을 띄우는 데에만 씁니다. 화면 내용이나 입력한 글자를 읽지 않고, 어떤 정보도 모으거나 보내지 않습니다. 사용자가 동의하고 직접 켤 때만 동작합니다.</td></tr>
+  </table>
+
+  <h2>5. 정보 보호</h2>
+  <p>기록과 설정은 폰의 앱 전용 저장 공간에 저장되어 다른 앱이 읽을 수 없습니다. 구글(Gemini), 나이트스카웃, makernel.com과 주고받는 내용은 암호화된 연결(HTTPS)로 보내집니다. 개발자는 사용자의 기록·사진·혈당·키를 받거나 보관하지 않습니다.</p>
+
+  <h2>6. 보관 기간과 삭제</h2>
+  <p>폰 안의 기록은 사용자가 지우거나 앱을 삭제할 때까지 보관됩니다. 식후 기록은 기록 카드를 꾹 눌러 하나씩 지울 수 있고, 앱을 삭제하면 폰 안의 기록이 모두 지워집니다. 구글 드라이브의 자동 백업은 구글 계정 설정에서 지울 수 있습니다. 개발자는 사용자의 기록을 따로 보관하지 않으므로 대신 삭제해 드릴 정보도 없습니다.</p>
+
+  <h2>7. 참고용 앱 안내</h2>
+  <p>따꼼햐는 식사와 혈당 기록을 돕는 참고용 앱이며 의료기기가 아닙니다. 진단이나 치료, 인슐린 용량을 정하는 데 쓸 수 없고, 음식 영양값은 사진을 보고 추정한 값이라 실제와 다를 수 있습니다. 치료에 관한 결정은 담당 의료진과 상의해 주세요.</p>
+
+  <h2>8. 문의</h2>
+  <table>
+    <tr><th>개인정보 보호책임자</th><td>MAKERNEL 운영자</td></tr>
+    <tr><th>이메일</th><td><a href="mailto:info@makernel.com">info@makernel.com</a></td></tr>
+  </table>
+
+  <h2>9. 방침 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 알립니다.</p>
+</main>
+
+<footer>© 2026 MAKERNEL · <a href="https://makernel.com/">makernel.com</a></footer>
+</body>
+</html>
